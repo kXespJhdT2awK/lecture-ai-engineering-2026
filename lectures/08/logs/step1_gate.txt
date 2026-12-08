@@ -1,0 +1,22 @@
+2026/12/08 18:27:47 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /Users/asanosho/.cache/uv/archive-v0/ltT_CleGCurCUlde/lib/python3.13/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/08 18:27:52 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/08 18:27:52 INFO mlflow.store.db.utils: Updating database tables
+2026/12/08 18:28:51 INFO mlflow.tracing.export.async_export_queue: Flushing the async trace logging queue before program exit. This may take a while...
+[条件] モデル gemini-3.5-flash-lite ／ 指示 b922c00126d0 ／ 評価セット data/eval/lec08_regression.jsonl v1 ／ コミット 9975018
+[段階0] テストを実行します（LLM を呼びません）
+  28 passed in 1.95s
+  ベースラインから変わったもの: なし（答えを決めるものは同じです。CI なら段階1を省けます）
+[段階1] 退行ケース 3 件で回答を作り、ルールで判定します（LLM を呼びます）
+  lec01-5steps   出典 ✓  検索 ✓  検索エラーなし ✓  根拠の回 ✓  → 合格（モデル応答 2 回・14.8 秒）
+  lec02-lora     出典 ✓  検索 ✓  検索エラーなし ✓  根拠の回 ✓  → 合格（モデル応答 2 回・23.2 秒）
+  lec03-loop     出典 ✓  検索 ✓  検索エラーなし ✓  根拠の回 ✓  → 合格（モデル応答 2 回・13.1 秒）
+[集計]
+  退行ケースの合格率: 1.00（ベースライン 1.00 ± 0.00）
+  出典付与率: 1.00（ベースライン 1.00 ± 0.00）
+  検索エラーの割合: 0.00（ベースライン 0.00）
+  1回の質問のモデル応答: 2.00（ベースライン 2.33）
+  1回の質問の時間: 平均 17.0 秒・中央値 14.8 秒・最大 23.2 秒（ベースライン 平均 2.6 秒）
+[判定] 合格：退行ケースはすべて合格しました
+[run] MLflow に記録しました（experiment: lec08-gate ／ run: 9975018）
+  画面で見るには、別のターミナルで次を実行します:
+  uv run --with mlflow==3.18.0 mlflow server --backend-store-uri sqlite:///.cache/mlflow/mlflow.db --port 5000

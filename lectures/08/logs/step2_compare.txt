@@ -1,0 +1,23 @@
+9975018 699816a0
+出典の指示なし 0900bf64
+元に戻した 6d8774e0
+== params that differ (STEP1 vs 出典の指示なし)
+git_dirty False -> True
+instructions_sha b922c00126d0 -> f5b3ae3f5037
+== metrics
+citation_rate 1.0 0.0
+cost_usd 0.0037316 0.0033315999999999997
+expected_lecture_rate 1.0 0.0
+input_tokens 7572.0 7047.0
+latency_sec 17.02 13.553333333333333
+latency_sec_max 23.22 17.31
+latency_sec_median 14.76 14.91
+output_tokens 584.0 487.0
+pass_rate 1.0 0.0
+requests_per_question 2.0 2.0
+search_error_rate 0.0 0.0
+searches_per_question 1.0 1.0
+traces 3
+search_materials "{\"results\": [{\"page_id\": \"lec03-main-p012\", \"document_id\": \"lec03-main\", \"lecture\": 3, \"document_title\": \"AIエージェント\", \"section\": \"Part 2 エージェントを組み立てる\", \"title\": \"ループ：ツールの結果を自動的にモデルに入力する\", \"page\": 12, \"content\": \"ループ：ツールの結果を自動的にモデルに入力する\\n出典）Willison「tools in a loop」（2025/9/18）、Yao et al.（2022）ReAct を基に作成。\\n©MATSUO-IWASAWA LAB, THE UNIVERSITY OF TOKYO\\nモデル\\n次の操作を書く\\
+search_materials "{\"results\": [{\"page_id\": \"lec02-main-p052\", \"document_id\": \"lec02-main\", \"lecture\": 2, \"document_title\": \"基盤モデルの仕組み\", \"section\": \"選んだモデルを、いつ・どう直すか\", \"title\": \"LoRA と QLoRA ：大きなモデルも GPU 1 台で調整できる\", \"page\": 52, \"content\": \"4/4 　選んだモデルを、いつ・どう直すか\\nLoRA と QLoRA ：大きなモデルも GPU 1 台で調整できる\\n元の重みは固定し、小さな「差分」だけを学習する（ LoRA ）。さらに元の重みを 4bit に圧縮する（ QLoRA ）\\n出典： E. J. Hu et al. 「 Lo
+search_materials "{\"results\": [{\"page_id\": \"lec01-main-p034\", \"document_id\": \"lec01-main\", \"lecture\": 1, \"document_title\": \"AIエンジニアリング概論とAIコーディング\", \"section\": \"AIエンジニアリングの基礎\", \"title\": \"AI エンジニアリングは、 5 つの工程の繰り返し\", \"page\": 34, \"content\": \"考え方 ①　モデルの周辺まで理解する\\nAI エンジニアリングは、 5 つの工程の繰り返し\\nモデルを作るのは一部。問題設定から改善まで、すべての工程を自分で回す\\n問題設定\\n• 入力と出力を決める\\n• 評価方法を決める\\n• 実現性・価値を\\n見積もる\\n本講座 第 4 回\\
