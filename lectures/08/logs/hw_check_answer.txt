@@ -1,0 +1,4 @@
+p.52 [(2, 52)] {'citation': True, 'searched': True, 'no_search_error': True, 'expected_lecture': True, 'cited_pages_retrieved': True}
+p.99 [(2, 99)] {'citation': True, 'searched': True, 'no_search_error': True, 'expected_lecture': True, 'cited_pages_retrieved': False}
+p.51, p.52 [(2, 51), (2, 52)] {'citation': True, 'searched': True, 'no_search_error': True, 'expected_lecture': True, 'cited_pages_retrieved': True}
+p.51-53 [(2, 51), (2, 52), (2, 53)] {'citation': True, 'searched': True, 'no_search_error': True, 'expected_lecture': True, 'cited_pages_retrieved': False}
